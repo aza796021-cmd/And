@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-a">
+
+    <div class="header-nav">
+        <button onclick="changeStyle('theme-a')">Classic</button>
+        <button onclick="changeStyle('theme-b')">Modern (Move)</button>
+    </div>
+
+    <div class="content-box">
+        <form id="userForm">
+            <h2 id="title">Contact Us</h2>
+            <input type="text" id="u_name" placeholder="Full Name" required>
+            <input type="email" id="u_email" placeholder="Email Address" required>
+            <textarea id="u_msg" placeholder="Message" rows="4"></textarea>
+            <button type="submit" id="submitBtn">Send</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
